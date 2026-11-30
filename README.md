@@ -1,15 +1,15 @@
-# OpenAPI Descriptions of 3GPP 5G APIs (Release 18)
+# OpenAPI Descriptions of 3GPP 5G APIs (Release 19)
 
-[![CircleCI](https://img.shields.io/circleci/build/gh/jdegre/5GC_APIs)](https://app.circleci.com/pipelines/github/jdegre/5GC_APIs?branch=Rel-18)
+[![CircleCI](https://img.shields.io/circleci/build/gh/jdegre/5GC_APIs)](https://app.circleci.com/pipelines/github/jdegre/5GC_APIs?branch=Rel-19)
 
-The files in this repository have been created by 3GPP, and the master source can be found in the [3GPP site](http://www.3gpp.org/DynaReport/29-series.htm), as part of the official 3GPP Technical Specifications.
+The files in this repository have been created by 3GPP, and the master source can be found in the [3GPP site](http://www.3gpp.org/DynaReport/29-series.htm) and the [3GPP Forge 5G_APIs repository](https://forge.3gpp.org/rep/all/5G_APIs/-/tree/REL-19), as part of the official 3GPP Technical Specifications.
 ```
-© 2024, 3GPP Organizational Partners (ARIB, ATIS, CCSA, ETSI, TSDSI, TTA, TTC).
+© 2026, 3GPP Organizational Partners (ARIB, ATIS, CCSA, ETSI, TSDSI, TTA, TTC).
 All rights reserved.
 ```
-API version: **March 2024**<br/>
+API version: **September 2026 (TSG#113)**<br/>
 Release status: **Frozen** <sup>&#x1F512;</sup><br/>
-Other releases: [Rel-17 (Frozen)](https://github.com/jdegre/5GC_APIs/tree/Rel-17), [Rel-16 (Frozen)](https://github.com/jdegre/5GC_APIs/tree/Rel-16), [Rel-15 (Frozen)](https://github.com/jdegre/5GC_APIs/tree/Rel-15)<br/>
+Other releases: [Rel-18 (Frozen)](https://github.com/jdegre/5GC_APIs/tree/Rel-18), [Rel-17 (Frozen)](https://github.com/jdegre/5GC_APIs/tree/Rel-17), [Rel-16 (Frozen)](https://github.com/jdegre/5GC_APIs/tree/Rel-16), [Rel-15 (Frozen)](https://github.com/jdegre/5GC_APIs/tree/Rel-15)<br/>
 - [Info about 3GPP Releases and their status](https://www.3gpp.org/specifications/67-releases)
 <br/><br/>
 
@@ -147,7 +147,7 @@ The links below will open the Swagger Editor (v3.6.23) and auto-load the OpenAPI
 
 ## UPF (User-Plane Function)
 * [Event Exposure](https://jdegre.github.io/loader.html?yaml=TS29564_Nupf_EventExposure.yaml)
-* [Get Private UE IP Address](https://jdegre.github.io/loader.html?yaml=TS29564_Nupf_GetPrivateUEIPaddr.yaml)
+* [Get UE Private IP Address and Identifiers](https://jdegre.github.io/loader.html?yaml=TS29564_Nupf_GetUEPrivateIPaddrAndIdentifiers.yaml)
 
 ## HSS (Home Subscriber Server)
 * [UE Authentication](https://jdegre.github.io/loader.html?yaml=TS29563_Nhss_UEAU.yaml)
@@ -345,7 +345,7 @@ NOTE: These APIs are not part of the 5G Core Network; these APIs are exposed by 
 ## SEAL (Service Enabler Architecture Layer)
 * [Network Resource Adaptation](https://jdegre.github.io/loader.html?yaml=TS29549_SS_NetworkResourceAdaptation.yaml)
 * [Network Resource Monitoring](https://jdegre.github.io/loader.html?yaml=TS29549_SS_NetworkResourceMonitoring.yaml)
-* [Network Slice Adaptation](https://jdegre.github.io/loader.html?yaml=TS29549_SS_NetworkSliceAdaptation.yaml)
+* [Network Slice Adaptation (NSCE, TS 29.435)](https://jdegre.github.io/loader.html?yaml=TS29435_NSCE_NetworkSliceAdaptation.yaml)
 * [User Profile Retrival](https://jdegre.github.io/loader.html?yaml=TS29549_SS_UserProfileRetrieval.yaml)
 * [Events](https://jdegre.github.io/loader.html?yaml=TS29549_SS_Events.yaml)
 * [Group Management](https://jdegre.github.io/loader.html?yaml=TS29549_SS_GroupManagement.yaml)
@@ -355,11 +355,11 @@ NOTE: These APIs are not part of the 5G Core Network; these APIs are exposed by 
 * [VAL Service Data Retrieval](https://jdegre.github.io/loader.html?yaml=TS29549_SS_VALServiceData.yaml)
 * [VAL Service Area Configuration](https://jdegre.github.io/loader.html?yaml=TS29549_SS_VALServiceAreaConfiguration.yaml)
 * [VAL service Parameter Provisioning](https://jdegre.github.io/loader.html?yaml=TS29549_SS_IdmParameterProvisioning.yaml)
-* [SEALDD Data Transmission](https://jdegre.github.io/loader.html?yaml=TS29549_SDD_Transmission.yaml)
-* [SEALDD Data Storage](https://jdegre.github.io/loader.html?yaml=TS29549_SDD_DataStorage.yaml)
-* [SEALDD Context Relocation](https://jdegre.github.io/loader.html?yaml=TS29549_SDD_DDContext.yaml)
-* [SEALDD Transmission Quality Measurement](https://jdegre.github.io/loader.html?yaml=TS29549_SDD_TransmissionQualityMeasurement.yaml)
-* [SEALDD Policy Configuration](https://jdegre.github.io/loader.html?yaml=TS29549_SDD_PolicyConfiguration.yaml)
+* [SEALDD Data Transmission](https://jdegre.github.io/loader.html?yaml=TS29548_SDD_Transmission.yaml)
+* [SEALDD Data Storage](https://jdegre.github.io/loader.html?yaml=TS29548_SDD_DataStorage.yaml)
+* [SEALDD Context Relocation](https://jdegre.github.io/loader.html?yaml=TS29548_SDD_DDContext.yaml)
+* [SEALDD Transmission Quality Measurement](https://jdegre.github.io/loader.html?yaml=TS29548_SDD_TransmissionQualityMeasurement.yaml)
+* [SEALDD Policy Configuration](https://jdegre.github.io/loader.html?yaml=TS29548_SDD_PolicyConfiguration.yaml)
 * [NSCE Server Policy Management](https://jdegre.github.io/loader.html?yaml=TS29435_NSCE_PolicyManagement.yaml)
 
 ## EDGEAPP (Enabling Edge Applications)
@@ -407,21 +407,9 @@ Note: The APIs at reference points M1 and M5 are exposed by the 5GMS AF.
 * [Common Data Types](https://jdegre.github.io/loader.html?yaml=TS26512_CommonData.yaml)
 
 ## Provisioning (M1)
-* [Provisioning Sessions](https://jdegre.github.io/loader.html?yaml=TS26512_M1_ProvisioningSessions.yaml)
-* [Server Certificates Provisioning](https://jdegre.github.io/loader.html?yaml=TS26512_M1_ServerCertificatesProvisioning.yaml)
-* [Content Preparation Templates Provisioning](https://jdegre.github.io/loader.html?yaml=TS26512_M1_ContentPreparationTemplatesProvisioning.yaml)
-* [Content Protocols Discovery](https://jdegre.github.io/loader.html?yaml=TS26512_M1_ContentProtocolsDiscovery.yaml)
-* [Content Hosting Provisioning](https://jdegre.github.io/loader.html?yaml=TS26512_M1_ContentHostingProvisioning.yaml)
-* [Consumption Reporting Provisioning](https://jdegre.github.io/loader.html?yaml=TS26512_M1_ConsumptionReportingProvisioning.yaml)
-* [Metrics Reporting Provisioning](https://jdegre.github.io/loader.html?yaml=TS26512_M1_MetricsReportingProvisioning.yaml)
-* [Policy Templates Provisioning](https://jdegre.github.io/loader.html?yaml=TS26512_M1_PolicyTemplatesProvisioning.yaml)
-* [Edge Resources Provisioning](https://jdegre.github.io/loader.html?yaml=TS26512_M1_EdgeResourcesProvisioning.yaml)
-* [Event Data Processing Provisioning](https://jdegre.github.io/loader.html?yaml=TS26512_M1_EventDataProcessingProvisioning.yaml)
+* In Rel-19 the generic M1 provisioning APIs moved to TS 26.510 (`TS26510_Maf_Provisioning_*`); see [New APIs in Release 19](#new-apis-in-release-19).
 
 ## Media Session Handling (M5)
-* [Service Access Information](https://jdegre.github.io/loader.html?yaml=TS26512_M5_ServiceAccessInformation.yaml)
-* [Consumption Reporting](https://jdegre.github.io/loader.html?yaml=TS26512_M5_ConsumptionReporting.yaml)
-* [Metrics Reporting](https://jdegre.github.io/loader.html?yaml=TS26512_M5_MetricsReporting.yaml)
 * [Dynamic Policies](https://jdegre.github.io/loader.html?yaml=TS26512_M5_DynamicPolicies.yaml)
 * [Network Assistance](https://jdegre.github.io/loader.html?yaml=TS26512_M5_NetworkAssistance.yaml)
 
@@ -452,9 +440,238 @@ Note: The APIs at reference points M1 and M5 are exposed by the 5GMS AF.
 
 ## Management Services (MnS)
 * [Provisioning MnS (TS 28.532)](https://jdegre.github.io/loader.html?yaml=TS28532_ProvMnS.yaml)
-* [Fault Supervision MnS (TS 28.532)](https://jdegre.github.io/loader.html?yaml=TS28532_FaultMnS.yaml)
 * [Performance Measurement Job Control MnS (28.550)](https://jdegre.github.io/loader.html?yaml=TS28550_PerfMeasJobCtrlMnS.yaml)
 * [File Data Reporting MnS (TS 28.532)](https://jdegre.github.io/loader.html?yaml=TS28532_FileDataReportingMnS.yaml)
 * [Performance Threshold Monitoring MnS (TS 28.532)](https://jdegre.github.io/loader.html?yaml=TS28532_PerfMnS.yaml)
 * [Heartbeat Notifications(TS 28.532)](https://jdegre.github.io/loader.html?yaml=TS28532_HeartbeatNtf.yaml)
 * [Streaming Data Reporting MnS (TS 28.532)](https://jdegre.github.io/loader.html?yaml=TS28532_StreamingDataMnS.yaml)
+
+# New APIs in Release 19
+APIs introduced (or renamed) in Rel-19, grouped by specification.
+
+## TS 24.283
+* [LMS_Information](https://jdegre.github.io/loader.html?yaml=TS24283_Lms_Information.yaml)
+* [LMS_Reporting](https://jdegre.github.io/loader.html?yaml=TS24283_Lms_Reporting.yaml)
+
+## TS 24.549
+* [ETC_Configuration](https://jdegre.github.io/loader.html?yaml=TS24549_ETC_Configuration.yaml)
+* [NSCE_SliceInfo](https://jdegre.github.io/loader.html?yaml=TS24549_NSCE_SliceInfo.yaml)
+
+## TS 24.550
+* [SM Server Data Source Registration and Notification Service](https://jdegre.github.io/loader.html?yaml=TS24550_SS_SmDataSourceRegistration.yaml)
+
+## TS 24.560
+* [Aimlec_AIMLEClientParticipation](https://jdegre.github.io/loader.html?yaml=TS24560_Aimlec_AIMLEClientParticipation.yaml)
+* [Aimlec_AIMLEClientServiceOperations](https://jdegre.github.io/loader.html?yaml=TS24560_Aimlec_AIMLEClientServiceOperations.yaml)
+* [Aimlec_AimlTaskTransfer](https://jdegre.github.io/loader.html?yaml=TS24560_Aimlec_AimlTaskTransfer.yaml)
+* [Aimlec_ClientDataProcessing](https://jdegre.github.io/loader.html?yaml=TS24560_Aimlec_ClientDataProcessing.yaml)
+* [Aimlec_FLGroupIndication](https://jdegre.github.io/loader.html?yaml=TS24560_Aimlec_FLGroupIndication.yaml)
+* [Aimlec_HFLTraining](https://jdegre.github.io/loader.html?yaml=TS24560_Aimlec_HFLTraining.yaml)
+* [Aimlec_MLModTngCapEva](https://jdegre.github.io/loader.html?yaml=TS24560_Aimlec_MLModTngCapEva.yaml)
+* [Aimles_AIMLEClientRegistration](https://jdegre.github.io/loader.html?yaml=TS24560_Aimles_AIMLEClientRegistration.yaml)
+* [Aimles_AimlTaskTransfer](https://jdegre.github.io/loader.html?yaml=TS24560_Aimles_AimlTaskTransfer.yaml)
+* [Aimles_SplitOpPipeline](https://jdegre.github.io/loader.html?yaml=TS24560_Aimles_SplitOpPipeline.yaml)
+* [Aimles_UeTLModelSelectionAssistance](https://jdegre.github.io/loader.html?yaml=TS24560_Aimles_UeTLModelSelectionAssistance.yaml)
+
+## TS 26.113
+* [Maf_Provisioning (Real-Time media Communication)](https://jdegre.github.io/loader.html?yaml=TS26113_Maf_Provisioning.yaml)
+* [Maf_SessionHandling (Real-Time media Communication)](https://jdegre.github.io/loader.html?yaml=TS26113_Maf_SessionHandling.yaml)
+
+## TS 26.264
+* [TS26264_CommonData](https://jdegre.github.io/loader.html?yaml=TS26264_CommonData.yaml)
+* [Mbar_Management_Assets](https://jdegre.github.io/loader.html?yaml=TS26264_Mbar_Management_Assets.yaml)
+* [Mbar_Management_AssociatedInformation](https://jdegre.github.io/loader.html?yaml=TS26264_Mbar_Management_AssociatedInformation.yaml)
+* [Mbar_Management_AvatarRepresentations](https://jdegre.github.io/loader.html?yaml=TS26264_Mbar_Management_AvatarRepresentations.yaml)
+* [Mbar_Management_Avatars](https://jdegre.github.io/loader.html?yaml=TS26264_Mbar_Management_Avatars.yaml)
+* [Mbar_Management_Sessions](https://jdegre.github.io/loader.html?yaml=TS26264_Mbar_Management_Sessions.yaml)
+
+## TS 26.510
+* [Media Delivery: Common Data Types](https://jdegre.github.io/loader.html?yaml=TS26510_CommonData.yaml)
+* [Maf_Provisioning_ConsumptionReporting](https://jdegre.github.io/loader.html?yaml=TS26510_Maf_Provisioning_ConsumptionReporting.yaml)
+* [Maf_Provisioning_ContentHosting](https://jdegre.github.io/loader.html?yaml=TS26510_Maf_Provisioning_ContentHosting.yaml)
+* [Maf_Provisioning_ContentPreparationTemplates](https://jdegre.github.io/loader.html?yaml=TS26510_Maf_Provisioning_ContentPreparationTemplates.yaml)
+* [Maf_Provisioning_ContentProtocols](https://jdegre.github.io/loader.html?yaml=TS26510_Maf_Provisioning_ContentProtocols.yaml)
+* [Maf_Provisioning_ContentPublishing](https://jdegre.github.io/loader.html?yaml=TS26510_Maf_Provisioning_ContentPublishing.yaml)
+* [Maf_Provisioning_EdgeResources](https://jdegre.github.io/loader.html?yaml=TS26510_Maf_Provisioning_EdgeResources.yaml)
+* [Maf_Provisioning_EventDataProcessing](https://jdegre.github.io/loader.html?yaml=TS26510_Maf_Provisioning_EventDataProcessing.yaml)
+* [Maf_Provisioning_MetricsReporting](https://jdegre.github.io/loader.html?yaml=TS26510_Maf_Provisioning_MetricsReporting.yaml)
+* [Maf_Provisioning_PolicyTemplates](https://jdegre.github.io/loader.html?yaml=TS26510_Maf_Provisioning_PolicyTemplates.yaml)
+* [Maf_Provisioning_ProvisioningSessions](https://jdegre.github.io/loader.html?yaml=TS26510_Maf_Provisioning_ProvisioningSessions.yaml)
+* [Maf_Provisioning_RealTimeCommunication](https://jdegre.github.io/loader.html?yaml=TS26510_Maf_Provisioning_RealTimeCommunication.yaml)
+* [Maf_Provisioning_ServerCertificates](https://jdegre.github.io/loader.html?yaml=TS26510_Maf_Provisioning_ServerCertificates.yaml)
+* [Maf_SessionHandling_ConsumptionReporting](https://jdegre.github.io/loader.html?yaml=TS26510_Maf_SessionHandling_ConsumptionReporting.yaml)
+* [Maf_SessionHandling_DynamicPolicy](https://jdegre.github.io/loader.html?yaml=TS26510_Maf_SessionHandling_DynamicPolicy.yaml)
+* [Maf_SessionHandling_MetricsReporting](https://jdegre.github.io/loader.html?yaml=TS26510_Maf_SessionHandling_MetricsReporting.yaml)
+* [Maf_SessionHandling_NetworkAssistance](https://jdegre.github.io/loader.html?yaml=TS26510_Maf_SessionHandling_NetworkAssistance.yaml)
+* [Maf_SessionHandling_ServiceAccessInformation](https://jdegre.github.io/loader.html?yaml=TS26510_Maf_SessionHandling_ServiceAccessInformation.yaml)
+* [Media Delivery: Notifications](https://jdegre.github.io/loader.html?yaml=TS26510_Notifications.yaml)
+
+## TS 26.512
+* [5G Media Streaming: Client data syntax for QoE metrics reporting](https://jdegre.github.io/loader.html?yaml=TS26512_ClientData.yaml)
+* [Maf_Provisioning (5G Media Streaming)](https://jdegre.github.io/loader.html?yaml=TS26512_Maf_Provisioning.yaml)
+* [Maf_SessionHandling (5G Media Streaming)](https://jdegre.github.io/loader.html?yaml=TS26512_Maf_SessionHandling.yaml)
+* [Mas_Configuration (5G Media Streaming)](https://jdegre.github.io/loader.html?yaml=TS26512_Mas_Configuration.yaml)
+* [Mas_Configuration_ContentHosting](https://jdegre.github.io/loader.html?yaml=TS26512_Mas_Configuration_ContentHosting.yaml)
+* [Mas_Configuration_ContentPreparationTemplates](https://jdegre.github.io/loader.html?yaml=TS26512_Mas_Configuration_ContentPreparationTemplates.yaml)
+* [Mas_Configuration_ContentPublishing](https://jdegre.github.io/loader.html?yaml=TS26512_Mas_Configuration_ContentPublishing.yaml)
+* [Mas_Configuration_ServerCertificates](https://jdegre.github.io/loader.html?yaml=TS26512_Mas_Configuration_ServerCertificates.yaml)
+
+## TS 28.310
+* [Energy Information NRM](https://jdegre.github.io/loader.html?yaml=TS28310_EnergyInformationNrm.yaml)
+
+## TS 28.531
+* [Network Slice Provisioning MnS](https://jdegre.github.io/loader.html?yaml=TS28531_NSProvMnS.yaml)
+* [Network Slice Subnet Provisioning MnS](https://jdegre.github.io/loader.html?yaml=TS28531_NSSProvMnS.yaml)
+
+## TS 28.561
+* [NDT NRM](https://jdegre.github.io/loader.html?yaml=TS28561_NdtNrm.yaml)
+
+## TS 28.567
+* [CCL NRM](https://jdegre.github.io/loader.html?yaml=TS28567_CclNrm.yaml)
+
+## TS 28.572
+* [3GPP Plan Provisioning Management API](https://jdegre.github.io/loader.html?yaml=TS28572_PlanManagement.yaml)
+
+## TS 28.623
+* [External data management NRM](https://jdegre.github.io/loader.html?yaml=TS28623_ExternalDataMgmtNrm.yaml)
+* [NRM Feautres](https://jdegre.github.io/loader.html?yaml=TS28623_FeatureNrm.yaml)
+
+## TS 29.175
+* [IMS AS ImsEventExposure Service](https://jdegre.github.io/loader.html?yaml=TS29175_Nimsas_ImsEE.yaml)
+* [IMS AS ImsParameterProvision Service](https://jdegre.github.io/loader.html?yaml=TS29175_Nimsas_ImsParameterProvision.yaml)
+* [IMS AS ImsSessionManagement Service](https://jdegre.github.io/loader.html?yaml=TS29175_Nimsas_ImsSessionManagement.yaml)
+
+## TS 29.222
+* [CAPIF_Open_Discover_Service_API](https://jdegre.github.io/loader.html?yaml=TS29222_CAPIF_Open_Discover_Service_API.yaml)
+
+## TS 29.257
+* [UAE Server Flight Path Monitoring Service](https://jdegre.github.io/loader.html?yaml=TS29257_UAE_FlightPathMonitoring.yaml)
+* [UAE Server Flight Route Support Service](https://jdegre.github.io/loader.html?yaml=TS29257_UAE_FlightRouteSupport.yaml)
+* [UAE Server NTZ Management Service](https://jdegre.github.io/loader.html?yaml=TS29257_UAE_NTZManagement.yaml)
+
+## TS 29.369
+* [Nadm_DM](https://jdegre.github.io/loader.html?yaml=TS29369_Nadm_DM.yaml)
+* [Nadm_Sec](https://jdegre.github.io/loader.html?yaml=TS29369_Nadm_Sec.yaml)
+
+## TS 29.392
+* [MMTel_CallControl API](https://jdegre.github.io/loader.html?yaml=TS29392_MMTel_CallControl.yaml)
+* [MMTel_CallEvent API](https://jdegre.github.io/loader.html?yaml=TS29392_MMTel_CallEvent.yaml)
+* [MMTel_DCAppCall API](https://jdegre.github.io/loader.html?yaml=TS29392_MMTel_DCAppCall.yaml)
+* [MMTel DC Application Management Service](https://jdegre.github.io/loader.html?yaml=TS29392_MMTel_DCAppManagement.yaml)
+
+## TS 29.435
+* [NSCE_ManagementServiceDiscovery](https://jdegre.github.io/loader.html?yaml=TS29435_NSCE_ManagementServiceDiscovery.yaml)
+* [NSCE Server Network Slice LifeCycle Management](https://jdegre.github.io/loader.html?yaml=TS29435_NSCE_NetSliceLifeCycleMngt.yaml)
+* [NSCE Server Edge Service Continuity Service](https://jdegre.github.io/loader.html?yaml=TS29435_NSCE_ServiceContinuity.yaml)
+* [NSCE_Server Slice API Management Service](https://jdegre.github.io/loader.html?yaml=TS29435_NSCE_SliceApiManagement.yaml)
+
+## TS 29.437
+* [SAn Server Spatial Anchors Discovery Service](https://jdegre.github.io/loader.html?yaml=TS29437_SS_SAnDiscovery.yaml)
+* [SAn Server Spatial Anchors Management Service](https://jdegre.github.io/loader.html?yaml=TS29437_SS_SAnManagement.yaml)
+* [SAn Server Spatial Anchor Usage Service](https://jdegre.github.io/loader.html?yaml=TS29437_SS_SAnUsage.yaml)
+* [SM Server SM Data Source Discovery](https://jdegre.github.io/loader.html?yaml=TS29437_SS_SmDataSourceDiscovery.yaml)
+* [SM Server Spatial Maps and SMAS Discovery Service](https://jdegre.github.io/loader.html?yaml=TS29437_SS_SmDiscovery.yaml)
+* [SM Server Spatial Map Localization](https://jdegre.github.io/loader.html?yaml=TS29437_SS_SmLocalization.yaml)
+* [SM Server Spatial Map Management Service](https://jdegre.github.io/loader.html?yaml=TS29437_SS_SmManagement.yaml)
+* [SMAS Registration Service](https://jdegre.github.io/loader.html?yaml=TS29437_SS_SmSmasRegistration.yaml)
+
+## TS 29.482
+* [AIMLES_AIMLEClientDiscovery](https://jdegre.github.io/loader.html?yaml=TS29482_AIMLES_AIMLEClientDiscovery.yaml)
+* [AIMLES_AIMLEClientSelection](https://jdegre.github.io/loader.html?yaml=TS29482_AIMLES_AIMLEClientSelection.yaml)
+* [AIMLE Service Operations Control and Management Service](https://jdegre.github.io/loader.html?yaml=TS29482_AIMLES_AIMLEServiceOperationsManagement.yaml)
+* [AIMLES_AssistedMLModelSelection](https://jdegre.github.io/loader.html?yaml=TS29482_AIMLES_AssistedMLModelSelection.yaml)
+* [AIMLE Context Transfer Service](https://jdegre.github.io/loader.html?yaml=TS29482_AIMLES_ContextTransfer.yaml)
+* [AIMLES Data Management Service](https://jdegre.github.io/loader.html?yaml=TS29482_AIMLES_DataManagement.yaml)
+* [AIMLES Federated Learning Member Group Support Service](https://jdegre.github.io/loader.html?yaml=TS29482_AIMLES_FLMemberGroupSupport.yaml)
+* [AIMLES_HierarchicalComputingAssist Service](https://jdegre.github.io/loader.html?yaml=TS29482_AIMLES_HierarchicalComputingAssist.yaml)
+* [AIMLE Machine Learning Model Performance Monitor Service](https://jdegre.github.io/loader.html?yaml=TS29482_AIMLES_MLModelPerfMonitor.yaml)
+* [AIMLES_MLModelRetrieval](https://jdegre.github.io/loader.html?yaml=TS29482_AIMLES_MLModelRetrieval.yaml)
+* [AIMLE ML Model Training API](https://jdegre.github.io/loader.html?yaml=TS29482_AIMLES_MLModelTraining.yaml)
+* [AIMLES_ML Model Update Request Service](https://jdegre.github.io/loader.html?yaml=TS29482_AIMLES_MLModelUpdate.yaml)
+* [AIMLES_SplitOpEvent](https://jdegre.github.io/loader.html?yaml=TS29482_AIMLES_SplitOpEvent.yaml)
+* [AIMLES_SplitOpNodeRegistration](https://jdegre.github.io/loader.html?yaml=TS29482_AIMLES_SplitOpNodeRegistration.yaml)
+* [AIMLE Transfer Learning Model Selection Assistance Service](https://jdegre.github.io/loader.html?yaml=TS29482_AIMLES_TLModelSelectionAssistance.yaml)
+* [Machine Learning Federated Learning Events Service](https://jdegre.github.io/loader.html?yaml=TS29482_MLR_FLEvents.yaml)
+* [AIMLE Repository Federated Member Service](https://jdegre.github.io/loader.html?yaml=TS29482_MLR_FLMember.yaml)
+* [AIMLE Server ML Model Management](https://jdegre.github.io/loader.html?yaml=TS29482_MLR_MLModelManagement.yaml)
+* [MLR_ModelInformationDiscovery](https://jdegre.github.io/loader.html?yaml=TS29482_MLR_ModelInformationDiscovery.yaml)
+
+## TS 29.506
+* [Unified Data Repository Service API file for Ambient IoT data](https://jdegre.github.io/loader.html?yaml=TS29506_Aiot_Data.yaml)
+
+## TS 29.518
+* [Namf_AIoT](https://jdegre.github.io/loader.html?yaml=TS29518_Namf_AIoT.yaml)
+
+## TS 29.520
+* [Nnwdaf_VFLInference](https://jdegre.github.io/loader.html?yaml=TS29520_Nnwdaf_VFLInference.yaml)
+* [Nnwdaf_VFLTraining](https://jdegre.github.io/loader.html?yaml=TS29520_Nnwdaf_VFLTraining.yaml)
+
+## TS 29.522
+* [3gpp-aiot](https://jdegre.github.io/loader.html?yaml=TS29522_AIoT.yaml)
+* [3gpp-addr-pp](https://jdegre.github.io/loader.html?yaml=TS29522_AddressingParamProvision.yaml)
+* [3gpp-caginfo-pp](https://jdegre.github.io/loader.html?yaml=TS29522_CagInfoParamProvision.yaml)
+* [3gpp-ims-ee](https://jdegre.github.io/loader.html?yaml=TS29522_ImsEventExposure.yaml)
+* [3gpp-ims-pp](https://jdegre.github.io/loader.html?yaml=TS29522_ImsParamProvision.yaml)
+* [3gpp-ims-sm](https://jdegre.github.io/loader.html?yaml=TS29522_ImsSessionManagement.yaml)
+* [3gpp-rslppi-pp](https://jdegre.github.io/loader.html?yaml=TS29522_RSLPPIParametersProvisioning.yaml)
+* [3gpp-uav-fa](https://jdegre.github.io/loader.html?yaml=TS29522_UAVFlightAssistance.yaml)
+* [3gpp-vfl-inference](https://jdegre.github.io/loader.html?yaml=TS29522_VFLInference.yaml)
+* [3gpp-vfl-nf-discovery](https://jdegre.github.io/loader.html?yaml=TS29522_VFLNFDiscovery.yaml)
+* [3gpp-vfl-training](https://jdegre.github.io/loader.html?yaml=TS29522_VFLTraining.yaml)
+
+## TS 29.530
+* [Naf_Inference](https://jdegre.github.io/loader.html?yaml=TS29530_Naf_Inference.yaml)
+* [Naf_Training Service API](https://jdegre.github.io/loader.html?yaml=TS29530_Naf_Training.yaml)
+* [Naf_VFLInference](https://jdegre.github.io/loader.html?yaml=TS29530_Naf_VFLInference.yaml)
+* [Naf_VFLTraining Service API](https://jdegre.github.io/loader.html?yaml=TS29530_Naf_VFLTraining.yaml)
+
+## TS 29.548
+* [SEALDD Background Data Transfer Service](https://jdegre.github.io/loader.html?yaml=TS29548_SDD_BDT.yaml)
+
+## TS 29.549
+* [SS_ADAE_AIMLMemberCapabilityAnalytics](https://jdegre.github.io/loader.html?yaml=TS29549_SS_ADAE_AIMLMemberCapabilityAnalytics.yaml)
+* [SS_ADAE_CollisionDetectionAnalytics](https://jdegre.github.io/loader.html?yaml=TS29549_SS_ADAE_CollisionDetectionAnalytics.yaml)
+* [ADAE Data Network Energy Analytics](https://jdegre.github.io/loader.html?yaml=TS29549_SS_ADAE_DN_energy_analytics.yaml)
+* [SS_ADAE_LocationRelatedUeGroupAnalytics](https://jdegre.github.io/loader.html?yaml=TS29549_SS_ADAE_LocationRelatedUeGroupAnalytics.yaml)
+* [SS_ADAE_ServerToServerPerformanceAnalytics](https://jdegre.github.io/loader.html?yaml=TS29549_SS_ADAE_ServerToServerPerformanceAnalytics.yaml)
+* [SS_ADAE_UeRatConnectivityAnalytics](https://jdegre.github.io/loader.html?yaml=TS29549_SS_ADAE_UeRatConnectivityAnalytics.yaml)
+* [SS_ADCCF_DataCollection API](https://jdegre.github.io/loader.html?yaml=TS29549_SS_ADCCF_DataCollection.yaml)
+* [SS_ASCAIInfoRetrieval](https://jdegre.github.io/loader.html?yaml=TS29549_SS_ASCAIInfoRetrieval.yaml)
+* [LM Server Location Confirmation Service Management Service](https://jdegre.github.io/loader.html?yaml=TS29549_SS_ConfirmLocation.yaml)
+* [DA Server digital asset Discovery Service](https://jdegre.github.io/loader.html?yaml=TS29549_SS_DADiscovery.yaml)
+* [SS_DAMediaManagement](https://jdegre.github.io/loader.html?yaml=TS29549_SS_DAMediaManagement.yaml)
+* [SS_DAProfileManagement](https://jdegre.github.io/loader.html?yaml=TS29549_SS_DAProfileManagement.yaml)
+* [LM Server Location Tracing Configuration Management Service](https://jdegre.github.io/loader.html?yaml=TS29549_SS_LocationHistoryInfoEvent.yaml)
+* [SS_SLPositioningManagement](https://jdegre.github.io/loader.html?yaml=TS29549_SS_SLPositioningManagement.yaml)
+
+## TS 29.558
+* [ACR Events Service](https://jdegre.github.io/loader.html?yaml=TS29558_Eecs_ACREvents.yaml)
+* [ECS ECS Discovery Service](https://jdegre.github.io/loader.html?yaml=TS29558_Eecs_ECSDiscovery.yaml)
+* [ECS Service Provisioning Service](https://jdegre.github.io/loader.html?yaml=TS29558_Eecs_ECSServiceProvisioning.yaml)
+
+## TS 29.562
+* [Nhss_imsEE](https://jdegre.github.io/loader.html?yaml=TS29562_Nhss_imsEE.yaml)
+
+## TS 29.563
+* [Nhss_PP](https://jdegre.github.io/loader.html?yaml=TS29563_Nhss_PP.yaml)
+
+## TS 29.566
+* [EIF Event Exposure Service](https://jdegre.github.io/loader.html?yaml=TS29566_Neif_EventExposure.yaml)
+
+## TS 29.569
+* [AIOTF Ambient IoT Service](https://jdegre.github.io/loader.html?yaml=TS29569_Naiotf_AIoT.yaml)
+
+## TS 29.570
+* [Nscp_EventExposure](https://jdegre.github.io/loader.html?yaml=TS29570_Nscp_EventExposure.yaml)
+
+## TS 29.572
+* [Nlmf_DataExposure](https://jdegre.github.io/loader.html?yaml=TS29572_Nlmf_DataExposure.yaml)
+
+## TS 29.576
+* [Nmfaf_ContextManagement](https://jdegre.github.io/loader.html?yaml=TS29576_Nmfaf_ContextManagement.yaml)
+
+## TS 29.591
+* [Nnef_Inference](https://jdegre.github.io/loader.html?yaml=TS29591_Nnef_Inference.yaml)
+* [Nnef_Training](https://jdegre.github.io/loader.html?yaml=TS29591_Nnef_Training.yaml)
+* [Nnef_VFLInference](https://jdegre.github.io/loader.html?yaml=TS29591_Nnef_VFLInference.yaml)
+* [Nnef_VFLTraining](https://jdegre.github.io/loader.html?yaml=TS29591_Nnef_VFLTraining.yaml)
